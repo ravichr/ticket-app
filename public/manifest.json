@@ -1,0 +1,10 @@
+{
+  "name": "TicketApp Organizer",
+  "short_name": "TicketApp",
+  "description": "Verify event tickets at the door",
+  "start_url": "/organizer",
+  "display": "standalone",
+  "background_color": "#0c0c0f",
+  "theme_color": "#0c0c0f",
+  "orientation": "portrait-primary"
+}
